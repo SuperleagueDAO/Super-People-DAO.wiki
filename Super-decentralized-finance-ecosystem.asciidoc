@@ -1,0 +1,64 @@
+Welcome to the Super-People-DAO wiki!
+Super decentralized finance ecosystem
+
+First,the main structure
+
+The Superdecentralized finance ecosystem consists of  Super  Labs, Super  Ventures, and Super  Media. 
+1.）Super Labs focuses on cryptocurrency-based decentralized wallets to build a complete DeFi stack. 
+Super Labs was conceived as a DeFi product builder focused on creating and developing a full-stack ecosystem of DeFi protocols and applications on multiple blockchains. Our mission is to meet untapped needs and enhance the demand utility in the DeFi space to help people access DeFi services more easily. 
+Most importantly, our suite of products will always focus on user operability and user-friendliness to bring DeFi closer to mass adoption. 
+The Super Labs ecosystem will be based on Super Wallets, allowing DeFi users across multiple blockchain networks to use DeFi services through a single wallet. 
+Our goal is that within a year of launch, Super Wallet will have more than 10million users worldwide, supporting multiple blockchains on mobile, browser extensions, and websites. 
+In addition, it will also embed a variety of functions such as private instant messaging, aggregate transactions, on-chain data query, contract auditing, etc., to meet the needs of users to a greater extent. 
+
+2） Super Ventures is primarily envisioned as an investment platform that invests primarily in builders building DeFi protocols and applications on Ethereum, Solana, Polkadot, Binance Smart Chain, and other L1s. 
+After our initial success, we will help and empower more Web3 entrepreneurs. We believe success will depend on teams that can fully execute innovative ideas with growth runways. In the long run, it can not only make the entire financial ecology more complete, but also bring continuous innovation and vitality to the entire industry. 
+
+3）Super  Media is Super  Finance's main media platform, which will reach at least millions of people per month when completed. 
+Super  Media's goals include:
+Develop Super Finance's connections with key organizations in the industry, disseminate relevant information in a timely manner, and bring value to the community and users in terms of insight, knowledge, experience, job opportunities, and more. 
+
+The three-pillar architecture is a solid combination that allows Super Finance to fully scale in all aspects. 
+With this exhaustive ecosystem of resources, organizations, and technologies, Super Finance aims to support the mass adoption of blockchain and cryptography. 
+
+Second:Development ideas and roadmap
+
+From Super  DAO to Super Finance
+Super Finance didn't happen overnight, we plan to evolve from Super DAO, a company focused on investing through integrated research Decentralized autonomous organizations. The first value investment target we chose was People, and we officially launched the D APP on May 7, 2023. 
+
+Q2 2023
+①	Super People DAO will achieve 500 million turnover and cover 30,000+ users. 
+②	Launch the token Super Token (referred to as Super) to create a 10,000-fold myth and a million-strong community consensus! 
+Super has no pre-sale, the initial total amount is 0, it can only be obtained through small order ranking rewards, and 1% of the redemption value of Super will be released according to the day, and the Super price will be fully benchmarked against People at this stage. 
+The total number of supers is only100000, and production stops when the total limit is reached. 
+The whole network withdrawal fee (3%) is used to buy back Super, Super is rising strongly, and the future can be expected! 
+
+Q3 2023
+①	Super People DAO will achieve 5 billion turnover and cover 100,000+ users. 
+②	The Super Wallet wallet is online and will deploy Super tokens on the Binance Smart Chain and Arbitrum networks.  Super has become an application-based token in the ecosystem that represents users and project parties to enjoy the functional rights of Super Wallet, and is also an important link connecting wallets, users and project parties. Super opens up the entire product business line of Super Wallet through circulation in various scenarios as a means of payment and proof of membership rights. For example, wallet VIP function unlocking, advertising fee payment, B-side business fee payment, live broadcast reward, community red envelope, etc. 
+③	Launch the super wallet node plan, hold Super tokens to obtain community governance rights and voting rights, and at the same time obtain Super  Wallet's above-mentioned income dividend rights, dividends are quarterly as the time point, once Super is transferred, the authority will be transferred accordingly. 
+
+Q 4 2023
+①		Super People DAO will achieve 10billion turnover and cover 300,000+ users. 
+②	Super Wallet received institutional investment from the following institutions: Hashed, Spartan Group, Alameda Research, ParaFi Capital, IOSG Ventures, Multicoin Capital, Nascent, SNZ, NGC Ventures, etc. 
+③	Super opens a buyback destruction program
+The Foundation will use 25% of each month's business income as buyback funds to buy back Super and destroy it. The Foundation has the right to dynamically adjust the proportion of repurchase funds (repurchase funds/monthly income) according to the actual operation of the project, and each adjustment will be announced one month in advance, and the minimum repurchase ratio is not less than 15%. In the end, the total number of the entire network was destroyed to 510,000. 
+
+2024年Q1
+①	Super Media was officially established. 
+②	Super Exchange Launch: It is positioned as a multi-chain liquidity aggregator, allowing users to exchange, stake, borrow, and win crypto assets at the best rates and slippage. 
+
+2024年Q2
+①	Super Gate is online, allowing assets to be exchanged and sent across multiple networks. It allows the exchange of tokens between ERC20<>SPL, ERC20<>TRC20<> BEP20, ERC20<>AVAX C-Chain<> AVAX X-Chain. 
+②	Super Ventures was officially established, opening the capital investment territory of the crypto circle. 
+
+Q 3 2024
+①	Super Media was officially established, and so far, the three major architectures of Super Finance have been built. 
+②	The platform conducts asset audits, and proofs of assets and earnings through the Merkle tree method. 
+
+Q 4 2024
+①	Super, as a full-platform governance token and the only circulating token, will be split1,000 times for a total of 510 million tokens, facilitating circulation and listing on mainstream exchanges. 
+②	3% of the proceeds of the entire platform (after asset audit and publicity) are permanently distributed to members who receive a total of more than 30million People in Super  People DAO. 
+③	5% of the income of the entire platform (after asset audit and publicity), weighted according to the contribution value in Super People DAO, enjoy forever. 
+
+Super Finance's planning route is the trinity of technology + media + capital investment, I believe that the future development prospects must be very broad! 
